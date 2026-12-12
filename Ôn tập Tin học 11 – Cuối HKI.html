@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Ôn tập Tin học 11 – Cuối HKI</title>
+<meta name="claude:search" content="Trang luyện trắc nghiệm ôn tập cuối học kì I môn Tin học 11 (Bài 8 đến Bài 12) gồm 50 câu nhiều phương án. Chọn bài, bấm đáp án để xem đúng sai ngay và theo dõi điểm. Giống một bộ đề flashcard trắc nghiệm trực tuyến.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#1d2433;--mu:#667;--bd:#dde1ea;--ac:#2563eb;--ok:#16a34a;--okb:#dcfce7;--no:#dc2626;--nob:#fee2e2;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151c;--card:#1b2030;--tx:#e8ebf3;--mu:#9aa3b8;--bd:#2c3348;--ac:#6b9bff;--okb:#12351f;--nob:#3b1717;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12151c;--card:#1b2030;--tx:#e8ebf3;--mu:#9aa3b8;--bd:#2c3348;--ac:#6b9bff;--okb:#12351f;--nob:#3b1717;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.35rem;margin:8px 0 2px}
+.sub{color:var(--mu);font-size:.9rem;margin:0 0 14px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}
+.tabs button{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:7px 14px;border-radius:99px;cursor:pointer;font:inherit;font-size:.92rem}
+.tabs button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;font-size:.95rem}
+.bar button{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:6px 12px;border-radius:8px;cursor:pointer;font:inherit;font-size:.88rem}
+.q{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin:0 0 12px}
+.q h3{font-size:1rem;margin:0 0 10px;font-weight:600}
+.q h3 span{color:var(--ac)}
+.o{display:block;width:100%;text-align:left;border:1px solid var(--bd);background:transparent;color:var(--tx);padding:9px 12px;margin:6px 0;border-radius:9px;cursor:pointer;font:inherit;font-size:.95rem}
+.o:hover:not(:disabled){border-color:var(--ac)}
+.o b{margin-right:6px}
+.o.ok{background:var(--okb);border-color:var(--ok)}
+.o.no{background:var(--nob);border-color:var(--no)}
+.o:disabled{cursor:default;color:var(--tx);opacity:1}
+.res{text-align:center;padding:18px;font-weight:600;font-size:1.05rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Ôn tập Tin học 11 – Cuối HKI</h1>
+<p class="sub">THPT Bình Hưng Hòa · Phần 1: Trắc nghiệm nhiều phương án (Bài 8 – Bài 12)</p>
+<div class="tabs" id="tabs"></div>
+<div class="bar"><span id="score"></span><button id="reset">Làm lại phần này</button></div>
+<div id="list"></div>
+<div class="res" id="res"></div>
+</main>
+<script>
+// [câu hỏi, [A,B,C,D], đáp án đúng (0–3)]
+const D=[
+{t:"Bài 8",q:[
+["Trong Gmail, để nhanh chóng tìm và xem danh sách các thư đã được đánh dấu là thư quan trọng, người dùng cần truy cập mục nào?",["Thư đã gửi (Sent)","Thư quan trọng (Important)","Thư nháp (Drafts)","Thư rác (Spam)"],1],
+["Trong Gmail, chức năng Nhãn (Label) được sử dụng chủ yếu nhằm mục đích nào?",["Tự động xóa các thư đã đọc khỏi hộp thư đến","Chuyển toàn bộ thư đến một địa chỉ email khác","Phân loại và quản lí thư theo các nhóm nội dung","Ngăn không cho người gửi tiếp tục gửi thư"],2],
+["Fanpage trên Facebook thường được sử dụng với mục đích nào?",["Quảng bá hình ảnh, sản phẩm và hoạt động của tổ chức, doanh nghiệp","Lưu trữ các tệp dữ liệu cá nhân thay cho máy tính","Quản lí danh sách thư điện tử của người dùng","Thay thế tài khoản cá nhân để đăng nhập các dịch vụ Internet"],0],
+["Một người dùng Gmail thường xuyên nhận được nhiều thư thuộc các nhóm công việc khác nhau. Người dùng muốn phân loại thư để thuận tiện tìm kiếm và quản lí. Giải pháp nào phù hợp nhất?",["Chuyển tất cả thư đã nhận sang mục Thư đã gửi","Đánh dấu tất cả thư là thư quan trọng để dễ phân biệt","Xóa những thư không đọc ngay khi chúng xuất hiện","Tạo các nhãn theo từng nhóm công việc và gắn nhãn phù hợp cho thư"],3],
+["Một học sinh muốn giới hạn người xem các bài viết mới trên trang cá nhân Facebook, không muốn bài viết được công khai với tất cả mọi người. Thiết lập nào phù hợp nhất?",["Chọn chế độ Công khai (Public)","Chọn chế độ Bạn bè (Friends)","Chọn chế độ Mọi người có liên kết","Bật chức năng tìm kiếm tài khoản trên Internet"],1],
+["Khi thiết lập quyền riêng tư trên Facebook, một người chọn chế độ “Chỉ mình tôi” (Only me) cho bài viết. Điều này có ý nghĩa gì?",["Chỉ những người nằm trong danh sách bạn bè thân thiết mới xem được bài viết","Tất cả người dùng Facebook đều có thể xem nếu biết đường dẫn bài viết","Chỉ chủ tài khoản có thể xem bài viết theo thiết lập quyền riêng tư đó","Những người được gắn thẻ trong bài viết có thể xem nội dung"],2],
+["Một giáo viên muốn sử dụng Gmail để quản lí thư trao đổi với học sinh theo từng nhóm lớp. Giáo viên cần có khả năng phân loại thư theo lớp và tìm lại thư của từng nhóm khi cần thiết. Cách thực hiện nào phù hợp nhất?",["Tạo nhãn riêng cho từng lớp, sau đó gắn nhãn tương ứng cho các thư cần quản lí","Đánh dấu tất cả thư là quan trọng và chỉ tìm kiếm trong mục Thư quan trọng","Chuyển tất cả thư của học sinh sang mục Thư đã gửi để thuận tiện theo dõi","Tạo nhiều tài khoản Gmail khác nhau và chuyển tiếp toàn bộ thư đến từng tài khoản"],0],
+["Một câu lạc bộ học sinh muốn giới thiệu hoạt động, đăng tải hình ảnh và chia sẻ thông tin về các chương trình của câu lạc bộ trên Facebook. Giải pháp nào phù hợp nhất với mục đích này?",["Sử dụng hộp thư đến của tài khoản Facebook để đăng tải thông tin hoạt động","Tạo nhóm trò chuyện riêng và chỉ gửi nội dung cho các thành viên trực tuyến","Sử dụng trang cá nhân của một thành viên để đăng tải toàn bộ hoạt động của câu lạc bộ","Tạo Fanpage, bổ sung thông tin giới thiệu và đăng tải nội dung hoạt động của câu lạc bộ"],3],
+["Một học sinh thường xuyên nhận được thư từ nhiều giáo viên, bạn bè và các nhóm học tập. Học sinh muốn vừa nhận biết nhanh thư quan trọng, vừa phân loại thư theo từng nhóm để tìm kiếm thuận tiện. Phương án nào đáp ứng đầy đủ nhất yêu cầu?",["Chỉ đánh dấu sao cho tất cả thư và sử dụng mục Thư có gắn dấu sao để tìm kiếm","Kết hợp đánh dấu thư quan trọng với việc tạo và gắn các nhãn tương ứng cho từng nhóm thư","Chỉ tạo một nhãn duy nhất cho toàn bộ thư và chuyển các thư đã đọc vào Thùng rác","Chuyển tiếp tất cả thư đến một tài khoản Gmail khác rồi tìm kiếm theo tên người gửi"],1],
+["Một học sinh muốn sử dụng Facebook để giới thiệu hoạt động của câu lạc bộ nhưng vẫn bảo vệ thông tin cá nhân trên trang cá nhân. Học sinh cần thực hiện: (1) Tạo Fanpage để đăng tải thông tin và hình ảnh hoạt động của câu lạc bộ. (2) Thiết lập quyền riêng tư cho các bài viết mới trên trang cá nhân. (3) Kiểm tra và điều chỉnh các quyền liên quan đến trang cá nhân và gắn thẻ. (4) Công khai toàn bộ thông tin cá nhân để mọi người dễ dàng tìm kiếm. Phương án nào phù hợp nhất?",["Chỉ thực hiện (1) và (4)","Thực hiện (1), (2) và (4)","Thực hiện (1), (2) và (3)","Thực hiện (2), (3) và (4)"],2]
+]},
+{t:"Bài 9",q:[
+["Nguyên tắc nào sau đây được sử dụng khi cần bình tĩnh xem xét một thông báo bất ngờ, tránh hành động vội vàng theo yêu cầu của đối tượng lừa đảo?",["Kiểm tra ngay","Dừng lại, không gửi","Hãy chậm lại","Chia sẻ thông tin"],2],
+["Trong các hành vi sau, hành vi nào thể hiện việc thực hiện quy tắc ứng xử an toàn, bảo mật thông tin trên môi trường số?",["Công khai mật khẩu tài khoản để bạn bè hỗ trợ khi cần","Bảo vệ thông tin cá nhân và kiểm soát quyền truy cập dữ liệu","Chia sẻ thông tin riêng tư của người khác khi chưa được phép","Sử dụng chung tài khoản cá nhân với nhiều người"],1],
+["Một website giả mạo trang thương mại điện tử thường được sử dụng với mục đích nào?",["Cung cấp dịch vụ lưu trữ dữ liệu miễn phí","Hỗ trợ người dùng kiểm tra thông tin sản phẩm","Tăng tốc độ truy cập Internet cho người dùng","Đánh cắp thông tin cá nhân và thông tin thanh toán"],3],
+["Một người nhận được tin nhắn thông báo trúng thưởng từ một tài khoản không quen biết, yêu cầu cung cấp thông tin cá nhân để nhận quà. Theo em, hành động nào phù hợp nhất?",["Hãy chậm lại, không vội tin vào thông báo và cân nhắc trước khi thực hiện yêu cầu","Chuyển tiếp thông báo cho bạn bè để cùng nhận thưởng","Cung cấp thông tin cá nhân để xác nhận quyền nhận thưởng","Trả lời ngay tin nhắn để hỏi cách thức nhận quà"],0],
+["Vì sao khi nhận được thông báo về một khoản tiền hoặc phần thưởng bất ngờ, người dùng cần kiểm tra thông tin trước khi thực hiện theo hướng dẫn?",["Vì mọi thông báo về phần thưởng trên Internet đều không đáng tin cậy","Vì việc kiểm tra giúp tăng tốc độ xử lí các giao dịch trực tuyến","Vì thông báo có thể được sử dụng để lừa người dùng cung cấp thông tin hoặc chuyển tiền","Vì các thông báo trên mạng xã hội thường không có giá trị pháp lí"],2],
+["Một học sinh đăng tải hình ảnh của bạn cùng lớp lên mạng xã hội kèm theo lời bình luận chế giễu ngoại hình. Hành vi này vi phạm chủ yếu quy tắc ứng xử nào trong môi trường số?",["Quy tắc an toàn, bảo mật thông tin","Quy tắc tôn trọng","Quy tắc trách nhiệm","Quy tắc lành mạnh"],1],
+["Một học sinh nhận được cuộc gọi từ người tự xưng là nhân viên hỗ trợ kĩ thuật. Người này thông báo máy tính của học sinh gặp sự cố và yêu cầu cài đặt một phần mềm không rõ nguồn gốc để khắc phục. Học sinh nên xử lí như thế nào?",["Làm theo hướng dẫn vì người gọi tự giới thiệu là nhân viên hỗ trợ kĩ thuật","Cài đặt phần mềm nhưng không cung cấp mật khẩu tài khoản","Nhờ bạn bè cài đặt giúp để tránh thao tác sai","Dừng thực hiện yêu cầu, kiểm tra thông tin qua kênh hỗ trợ chính thức và không cài đặt phần mềm chưa xác minh"],3],
+["Một học sinh nhận được đường dẫn đến website bán hàng có giá sản phẩm thấp bất thường. Website yêu cầu đăng nhập tài khoản và cung cấp thông tin thanh toán để hoàn tất đơn hàng. Cách xử lí nào phù hợp nhất?",["Kiểm tra địa chỉ website, xác minh nguồn cung cấp và không nhập thông tin khi chưa xác thực độ tin cậy","Đăng nhập bằng tài khoản mạng xã hội để tiết kiệm thời gian","Cung cấp thông tin thanh toán trước rồi kiểm tra lại sau","Chia sẻ đường dẫn cho nhiều người để xác định website có đáng tin cậy không"],0],
+["Một học sinh nhận được tin nhắn thông báo tài khoản của mình có dấu hiệu vi phạm và sẽ bị khóa. Tin nhắn yêu cầu truy cập một đường dẫn để xác minh thông tin ngay lập tức. Nên chọn phương án nào để xử lí?",["Truy cập đường dẫn bằng trình duyệt ẩn danh, sau đó kiểm tra thông tin người gửi","Chuyển tiếp tin nhắn cho bạn bè để hỏi ý kiến rồi thực hiện yêu cầu nếu được đồng ý","Bình tĩnh không thao tác vội, xác minh thông báo qua kênh chính thức và không cung cấp thông tin khi chưa xác thực","Trả lời tin nhắn yêu cầu người gửi chứng minh danh tính trước khi truy cập đường dẫn"],2],
+["Một học sinh tham gia nhóm mạng xã hội của lớp. Trong nhóm xuất hiện một bài đăng có nội dung chưa được kiểm chứng, kèm hình ảnh riêng tư của một bạn học sinh khác. Một số thành viên đề nghị chia sẻ bài viết rộng rãi để mọi người cùng biết. Cách ứng xử nào phù hợp nhất với các quy tắc ứng xử trong môi trường số?",["Chia sẻ bài viết nhưng không bình luận để tránh gây tranh cãi","Không phát tán nội dung, tôn trọng quyền riêng tư, kiểm chứng thông tin và có trách nhiệm thông báo cho người quản lí nhóm khi cần thiết","Tải hình ảnh về máy để lưu giữ làm bằng chứng và gửi cho các nhóm khác","Bình luận công khai yêu cầu người đăng xóa bài, đồng thời chia sẻ bài viết để cảnh báo mọi người"],1]
+]},
+{t:"Bài 10",q:[
+["Trong hoạt động quản lí điểm học tập, thao tác nào sau đây được xem là cập nhật dữ liệu?",["Lập danh sách học sinh có điểm Toán từ 8 trở lên","Thay đổi điểm của học sinh khi phát hiện đã nhập sai","Tính điểm trung bình môn của từng học sinh","Thống kê số học sinh đạt loại Giỏi"],1],
+["Hoạt động nào sau đây thuộc quá trình truy xuất dữ liệu?",["Bổ sung điểm kiểm tra còn thiếu vào bảng điểm","Sửa họ tên học sinh bị nhập sai trong danh sách","Tìm danh sách học sinh có điểm trung bình trên 8","Nhập thêm thông tin học sinh mới vào hồ sơ lớp"],2],
+["Thiết bị nào sau đây là ví dụ tiêu biểu về việc sử dụng công nghệ thu thập dữ liệu tự động được đề cập trong bài học?",["Máy quét mã vạch tại quầy thanh toán","Bàn phím dùng để nhập thông tin sản phẩm","Máy in dùng để in hóa đơn bán hàng","Màn hình dùng để hiển thị thông tin sản phẩm"],0],
+["Một giáo viên nhập điểm kiểm tra của học sinh vào bảng điểm. Sau đó, giáo viên phát hiện điểm của một học sinh bị nhập nhầm từ 6 thành 8. Việc điều chỉnh dữ liệu này có ý nghĩa quan trọng nhất là gì?",["Giúp việc tìm kiếm học sinh theo tên nhanh hơn","Làm tăng số lượng thông tin được lưu trữ","Tạo thêm một bảng dữ liệu mới để đối chiếu","Bảo đảm dữ liệu phản ánh đúng thông tin thực tế"],3],
+["Một trường học sử dụng dữ liệu điểm kiểm tra để lập danh sách học sinh có kết quả dưới mức yêu cầu và thống kê số lượng học sinh theo từng mức học lực. Nhận định nào sau đây chính xác nhất?",["Cả hai hoạt động đều là cập nhật vì có sử dụng dữ liệu điểm","Lập danh sách là tìm kiếm, còn thống kê là tổng hợp thông tin","Lập danh sách là thu thập tự động, còn thống kê là lưu trữ dữ liệu","Cả hai hoạt động đều là nhập thêm dữ liệu vào bảng điểm"],1],
+["Vì sao dữ liệu trong một hệ thống quản lí cần được cập nhật thường xuyên?",["Để số lượng bản ghi trong hệ thống luôn tăng lên","Để mọi thông tin cũ được thay thế bằng thông tin mới","Để dữ liệu phản ánh kịp thời tình hình thực tế","Để giảm nhu cầu tìm kiếm và thống kê thông tin"],2],
+["Một giáo viên chủ nhiệm cần lập danh sách học sinh có điểm trung bình môn Toán cuối học kì từ 8,0 trở lên để đề xuất khen thưởng. Giáo viên nên thực hiện thao tác nào?",["Cập nhật điểm của tất cả học sinh trong bảng điểm","Tìm kiếm và lọc các học sinh thỏa mãn điều kiện điểm","Thu thập lại toàn bộ dữ liệu học tập của lớp","Thống kê tổng số học sinh có tên trong danh sách lớp"],1],
+["Một siêu thị sử dụng máy quét mã vạch khi thanh toán. Dữ liệu về sản phẩm được ghi nhận trong quá trình quét mã. Lợi ích trực tiếp của phương thức này là gì?",["Thay thế hoàn toàn việc quản lí dữ liệu sản phẩm","Loại bỏ nhu cầu kiểm tra thông tin hàng hóa","Tự động xác định nhu cầu mua sắm của khách hàng","Hỗ trợ thu thập thông tin nhanh chóng trong quá trình bán hàng"],3],
+["Một nhà trường sử dụng bảng dữ liệu điểm học tập để phục vụ công tác quản lí. Cuối học kì, giáo viên phát hiện một số điểm bị nhập sai, đồng thời Ban giám hiệu cần danh sách học sinh có điểm trung bình từ 8,0 trở lên và thống kê số học sinh theo từng mức kết quả. Quy trình nào sau đây phù hợp nhất?",["Thống kê kết quả trước, sau đó sửa điểm và lập danh sách học sinh","Lập danh sách học sinh, sau đó nhập lại toàn bộ dữ liệu điểm","Điều chỉnh dữ liệu sai, sau đó truy xuất danh sách và thống kê kết quả","Thu thập lại dữ liệu tự động, sau đó xóa bảng điểm cũ"],2],
+["Một cửa hàng thường xuyên gặp tình trạng thiếu một số mặt hàng bán chạy nhưng lại tồn nhiều mặt hàng ít được tiêu thụ. Cửa hàng đã sử dụng máy quét mã vạch để ghi nhận thông tin bán hàng. Giải pháp nào thể hiện việc khai thác dữ liệu phục vụ quản lí hiệu quả nhất?",["Tổng hợp dữ liệu bán hàng để xác định mặt hàng tiêu thụ nhiều, từ đó điều chỉnh kế hoạch nhập hàng","Lưu lại toàn bộ mã vạch đã quét và không cần phân tích dữ liệu bán hàng","Chỉ sử dụng số lượng hàng nhập vào để quyết định mặt hàng cần bổ sung","Tăng số lần quét mã vạch để dữ liệu bán hàng được lưu trữ nhiều hơn"],0]
+]},
+{t:"Bài 11",q:[
+["Trong tổ chức lưu trữ dữ liệu, tình trạng một thông tin được ghi lại nhiều lần ở các vị trí khác nhau, không cần thiết, được gọi là gì?",["Tính toàn vẹn dữ liệu","Tính độc lập dữ liệu","Dư thừa dữ liệu","Tính nhất quán dữ liệu"],2],
+["Cơ sở dữ liệu (CSDL) được hiểu là gì?",["Tập hợp dữ liệu có liên quan với nhau, được lưu trữ có tổ chức trên máy tính","Tập hợp các phần mềm dùng để nhập và xử lí thông tin","Một chương trình dùng để tìm kiếm và thống kê dữ liệu","Một tập hợp các thiết bị dùng để lưu trữ thông tin"],0],
+["Thuộc tính nào của CSDL thể hiện yêu cầu dữ liệu phải được bảo vệ, chỉ cho phép người có quyền truy cập và khai thác?",["Tính toàn vẹn","Tính nhất quán","Tính không dư thừa","Tính bảo mật và an toàn"],3],
+["Một trường học lưu thông tin học sinh trong hai bảng dữ liệu riêng biệt. Khi học sinh thay đổi địa chỉ, nhân viên chỉ cập nhật ở một bảng, bảng còn lại vẫn giữ địa chỉ cũ. Tình trạng này thể hiện hạn chế nào?",["Dữ liệu không thể được lưu trữ trên máy tính","Dữ liệu bị dư thừa, dễ dẫn đến thiếu nhất quán","Phần mềm không thể khai thác dữ liệu đã lưu","Dữ liệu không thể được tìm kiếm theo từng thuộc tính"],1],
+["Một phần mềm quản lí học sinh được nâng cấp, thay đổi cách tổ chức và lưu trữ dữ liệu. Nếu phần mềm khai thác được thiết kế phù hợp, người sử dụng không phải thay đổi toàn bộ cách làm việc khi cấu trúc lưu trữ thay đổi. Điều này thể hiện thuộc tính nào của CSDL?",["Tính toàn vẹn dữ liệu","Tính bảo mật dữ liệu","Tính độc lập dữ liệu","Tính không dư thừa dữ liệu"],2],
+["Trong một CSDL quản lí học sinh, mỗi học sinh cần có thông tin chính xác về họ tên, ngày sinh và lớp đang theo học. Ý nghĩa của tính toàn vẹn dữ liệu trong trường hợp này là gì?",["Dữ liệu phải đáp ứng các điều kiện hợp lệ và phản ánh đúng đối tượng được quản lí","Mỗi thông tin phải được lưu thành nhiều bản để dễ đối chiếu","Người dùng được phép thay đổi mọi thông tin mà không cần kiểm tra","Các dữ liệu phải được lưu ở nhiều máy tính khác nhau"],0],
+["Một trường học quản lí danh sách học sinh và điểm học tập bằng hai tệp dữ liệu riêng biệt. Khi một học sinh chuyển lớp, nhân viên phải sửa thông tin ở nhiều vị trí. Giải pháp nào phù hợp nhất với yêu cầu tổ chức lưu trữ dữ liệu khoa học?",["Tạo thêm bản sao của cả hai tệp để dự phòng","Giữ nguyên cách lưu trữ và yêu cầu nhân viên kiểm tra thường xuyên","Tăng số lượng trường thông tin trong mỗi tệp dữ liệu","Tổ chức dữ liệu có liên quan hợp lí, hạn chế lưu lặp thông tin"],3],
+["Một thư viện lưu thông tin sách, bạn đọc và hoạt động mượn trả sách trên máy tính. Khi cần thống kê số lượt mượn của từng bạn đọc, thư viện có thể khai thác dữ liệu đã lưu. Nhận định nào đúng nhất?",["Các thông tin trên chỉ là dữ liệu nếu chưa được in ra giấy","Tập hợp dữ liệu có liên quan được tổ chức lưu trữ có thể tạo thành CSDL phục vụ quản lí","Mỗi loại thông tin phải được lưu trong một phần mềm hoàn toàn riêng biệt","Việc thống kê chỉ thực hiện được khi nhập lại toàn bộ thông tin"],1],
+["Một công ty quản lí thông tin khách hàng. Do lưu trữ cùng một khách hàng ở nhiều vị trí, khi khách hàng thay đổi số điện thoại, các bộ phận cập nhật không đồng nhất. Sau đó, một nhân viên không có quyền vẫn xem được thông tin cá nhân của khách hàng. Những thuộc tính CSDL nào đang bị ảnh hưởng trực tiếp?",["Tính toàn vẹn và tính độc lập dữ liệu","Tính không dư thừa và tính toàn vẹn","Tính nhất quán và tính bảo mật, an toàn","Tính độc lập và tính không dư thừa"],2],
+["Một trường học xây dựng hệ thống lưu trữ dữ liệu học sinh. Hệ thống cần đáp ứng các yêu cầu: (1) Hạn chế việc lưu trùng lặp thông tin học sinh. (2) Cho phép thay đổi phần mềm khai thác mà không phải tổ chức lại toàn bộ dữ liệu. (3) Đảm bảo thông tin học sinh hợp lệ và chính xác. (4) Cho phép mọi người truy cập dữ liệu mà không cần phân quyền. Phương án nào thể hiện đúng các yêu cầu tổ chức CSDL khoa học và an toàn?",["Chỉ đáp ứng (1) và (2)","Đáp ứng (1), (2) và (4)","Đáp ứng (2), (3) và (4)","Đáp ứng (1), (2) và (3)"],3]
+]},
+{t:"Bài 12",q:[
+["Phần mềm nào sau đây được gọi là hệ quản trị cơ sở dữ liệu (QTCSDL)?",["Phần mềm dùng để thiết kế giao diện người dùng","Phần mềm dùng để tạo lập, cập nhật và khai thác CSDL","Phần mềm dùng để soạn thảo và trình bày văn bản","Phần mềm dùng để quản lí các thiết bị phần cứng"],1],
+["Chức năng nào sau đây thuộc nhóm chức năng định nghĩa dữ liệu của hệ QTCSDL?",["Tìm kiếm bản ghi theo điều kiện xác định","Sao lưu dữ liệu để phòng ngừa sự cố","Thêm bản ghi mới vào bảng dữ liệu","Khai báo cấu trúc và các ràng buộc của CSDL"],3],
+["Một hệ CSDL mà dữ liệu được lưu trữ tập trung trên một máy tính được gọi là gì?",["Hệ CSDL tập trung","Hệ CSDL phân tán","Hệ CSDL độc lập","Hệ CSDL trực tuyến"],0],
+["Một hệ QTCSDL cho phép người dùng thêm, sửa, xóa dữ liệu và tìm kiếm thông tin theo những tiêu chí khác nhau. Các thao tác này thuộc nhóm chức năng nào?",["Định nghĩa dữ liệu","Bảo mật và an toàn dữ liệu","Cập nhật và truy xuất dữ liệu","Giao diện lập trình ứng dụng"],2],
+["Trong một hệ thống quản lí điểm, học sinh chỉ được xem điểm của mình, giáo viên được cập nhật điểm của lớp phụ trách. Hệ QTCSDL cần thực hiện chức năng nào để đáp ứng yêu cầu này?",["Định nghĩa cấu trúc các bảng điểm","Kiểm soát quyền truy cập dữ liệu","Tạo giao diện nhập và xuất dữ liệu","Sao lưu dữ liệu định kì"],1],
+["Nhận định nào mô tả chính xác mối quan hệ giữa phần mềm ứng dụng, hệ QTCSDL và CSDL?",["Phần mềm ứng dụng trực tiếp thay thế hệ QTCSDL trong quản lí dữ liệu","CSDL thực hiện các yêu cầu của người dùng và điều khiển phần mềm ứng dụng","Hệ QTCSDL chỉ có nhiệm vụ lưu trữ dữ liệu, không tham gia truy xuất","Phần mềm ứng dụng trao đổi với CSDL thông qua hệ QTCSDL"],3],
+["Một trường học sử dụng phần mềm quản lí học sinh. Khi giáo viên nhập điểm kiểm tra, hệ thống cần kiểm tra dữ liệu có hợp lệ hay không trước khi ghi vào CSDL. Nhóm chức năng nào của hệ QTCSDL liên quan trực tiếp nhất đến yêu cầu này?",["Nhóm chức năng cập nhật và truy xuất dữ liệu","Nhóm chức năng giao diện lập trình ứng dụng","Nhóm chức năng định nghĩa dữ liệu","Nhóm chức năng sao lưu dữ liệu"],0],
+["Một ngân hàng có nhiều chi nhánh tại các tỉnh, thành phố. Mỗi chi nhánh có CSDL riêng, các CSDL được kết nối với nhau thông qua mạng máy tính để phục vụ hoạt động chung. Mô hình nào phù hợp nhất?",["Hệ CSDL tập trung","Hệ CSDL phân tán","Hệ CSDL độc lập","Hệ CSDL đơn người dùng"],1],
+["Một doanh nghiệp đang sử dụng hệ CSDL tập trung. Toàn bộ dữ liệu được lưu trên máy chủ tại trụ sở chính, các chi nhánh truy cập thông qua mạng máy tính. Khi máy chủ gặp sự cố, các chi nhánh đều không thể khai thác dữ liệu. Nhận định nào giải thích chính xác nhất hạn chế của mô hình này?",["Dữ liệu tại mỗi chi nhánh không thể được cập nhật độc lập","Các phần mềm ứng dụng không thể truy cập cùng một CSDL","Hoạt động của toàn hệ thống phụ thuộc vào máy tính lưu trữ CSDL trung tâm","Việc quản lí dữ liệu bắt buộc phải thực hiện tại từng chi nhánh"],2],
+["Một tập đoàn có nhiều chi nhánh ở các khu vực địa lí khác nhau. Ban lãnh đạo muốn mỗi chi nhánh có thể khai thác dữ liệu tại chỗ, đồng thời các chi nhánh vẫn trao đổi thông tin qua mạng máy tính. Tuy nhiên, việc triển khai cần cân nhắc độ phức tạp trong quản lí và bảo mật. Phương án nào phù hợp nhất?",["Sử dụng hệ CSDL tập trung vì dữ liệu chỉ cần lưu tại trụ sở chính","Sử dụng các tệp dữ liệu riêng biệt, không cần hệ QTCSDL","Sử dụng một máy tính tại mỗi chi nhánh nhưng không kết nối mạng","Sử dụng hệ CSDL phân tán, có các CSDL và hệ QTCSDL tại các địa điểm"],3]
+]}
+];
+const L="ABCD";let cur=0,ans={};
+const $=id=>document.getElementById(id);
+function tabs(){$("tabs").innerHTML="";D.concat([{t:"Tất cả"}]).forEach((d,i)=>{const b=document.createElement("button");b.textContent=d.t;b.className=i===cur?"on":"";b.onclick=()=>{cur=i;tabs();render()};$("tabs").appendChild(b)})}
+function items(){const r=[];D.forEach((d,bi)=>{if(cur===D.length||cur===bi)d.q.forEach((q,qi)=>r.push({k:bi+"-"+qi,n:qi+1,t:d.t,q}))});return r}
+function render(){const its=items();$("list").innerHTML="";let done=0,ok=0;
+its.forEach(it=>{const a=ans[it.k],c=document.createElement("div");c.className="q";
+const h=document.createElement("h3");h.innerHTML="<span>"+(cur===D.length?it.t+" · ":"")+"Câu "+it.n+".</span> ";h.append(it.q[0]);c.appendChild(h);
+it.q[1].forEach((o,i)=>{const b=document.createElement("button");b.className="o";b.innerHTML="<b>"+L[i]+".</b>";b.append(o);
+if(a!==undefined){b.disabled=true;if(i===it.q[2])b.classList.add("ok");else if(i===a)b.classList.add("no")}
+else b.onclick=()=>{ans[it.k]=i;render()};c.appendChild(b)});
+if(a!==undefined){done++;if(a===it.q[2])ok++}$("list").appendChild(c)});
+$("score").textContent="Đã làm "+done+"/"+its.length+" · Đúng "+ok;
+$("res").textContent=done===its.length&&its.length?"Hoàn thành! Điểm: "+ok+"/"+its.length+" ("+(ok/its.length*10).toFixed(1).replace(".",",")+"/10)":""}
+$("reset").onclick=()=>{items().forEach(it=>delete ans[it.k]);render();window.scrollTo(0,0)};
+tabs();render();
+</script>
+</body>
+</html>
